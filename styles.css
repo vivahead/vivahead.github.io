@@ -455,3 +455,24 @@ body, body * { color: #000 !important; }
 .title, .section-title, .section-subtitle, #latest-update h2 {
   text-align: center !important;
 }
+
+/* Typography matched to the MVP4D project page. */
+body { font-family: 'Noto Sans', sans-serif; font-size: 16px; font-weight: 400; line-height: 1.5; }
+.publication-title, .publication-authors, .publication-affiliations, .teaser {
+  font-family: 'Google Sans', 'Noto Sans', sans-serif;
+}
+.title, .section-title, .section-subtitle, .viewer-title, #latest-update h2 {
+  font-family: 'Noto Sans', sans-serif;
+}
+.publication-title { font-family: 'Google Sans', 'Noto Sans', sans-serif; }
+.publication-title, .title.is-3, #latest-update h2 {
+  font-size: 2rem; font-weight: 600; line-height: 1.125; letter-spacing: normal;
+}
+.title.is-4, .section-subtitle { font-size: 1.5rem; font-weight: 600; line-height: 1.125; }
+.publication-authors, .publication-affiliations { font-size: 1.25rem; font-weight: 400; line-height: 1.5; }
+.subtitle, .section-caption, #latest-update figcaption, #latest-update .intro {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 1.25rem; font-weight: 400; line-height: 1.25; letter-spacing: normal;
+}
+.teaser .subtitle { font-family: 'Google Sans', 'Noto Sans', sans-serif; }
+#abstract .content, .abstract-copy { font-size: 0.8125rem; line-height: 1.45; }
