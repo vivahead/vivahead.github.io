@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261129-abstract-caption" />
+    <link rel="stylesheet" href="styles.css?v=20261129-carousel" />
   </head>
   <body>
     <main>
@@ -104,7 +104,7 @@
           <div class="container is-max-desktop">
             <h2 class="title is-3">Results</h2>
             <h2 class="subtitle">
-              Results are grouped by behavior: head reconstruction, animatable driving, and editing with
+              Results are grouped by behavior: head reconstruction, animation, and editing with
               relighting. Videos load as they enter the viewport to keep the project page responsive.
             </h2>
 
@@ -127,7 +127,7 @@
             </div>
 
             <div class="gallery-block">
-              <h3 class="title is-4 has-text-centered">Animatable</h3>
+              <h3 class="title is-4 has-text-centered">Animation</h3>
               <div class="video-row four">
                 <figure class="result-item portrait">
                   <video data-src="assets/videos/sketch.mp4" muted loop playsinline preload="none"></video>
@@ -201,7 +201,9 @@
         <div class="hero-body">
           <div class="container is-max-desktop">
             <h2 class="title is-3">More Reenactment Results</h2>
-            <div class="grid-collection" aria-label="LivePortrait animation grids">
+            <div class="reenactment-carousel" data-reenactment-carousel>
+              <button class="comparison-button" type="button" data-reenactment-prev aria-label="Previous reenactment results">&lt;</button>
+              <div class="grid-collection" data-reenactment-track tabindex="0" aria-label="More reenactment results">
               <div class="nine-grid" aria-label="LivePortrait animation grid 1">
                 <video data-src="assets/grid/view_r0_c0--example_video.mp4" muted loop playsinline preload="none"></video>
                 <video data-src="assets/grid/view_r0_c1--example_video.mp4" muted loop playsinline preload="none"></video>
@@ -235,18 +237,16 @@
                 <video data-src="assets/grid_extra_2/view_r2_c1--example_video.mp4" muted loop playsinline preload="none"></video>
                 <video data-src="assets/grid_extra_2/view_r2_c2--example_video.mp4" muted loop playsinline preload="none"></video>
               </div>
+              </div>
+              <button class="comparison-button" type="button" data-reenactment-next aria-label="Next reenactment results">&gt;</button>
             </div>
+            <p class="reenactment-position" data-reenactment-position aria-live="polite">1 / 3</p>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container is-max-desktop has-text-centered">
-        <p>VivaHead</p>
-      </div>
-    </footer>
 
-    <script src="script.js?v=16"></script>
+    <script src="script.js?v=20261129-carousel"></script>
   </body>
 </html>

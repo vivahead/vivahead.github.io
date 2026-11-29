@@ -502,3 +502,16 @@ figcaption, #latest-update figcaption {
   font-size: 16px;
   line-height: 1.5;
 }
+
+/* One large, white-backed result grid at a time. */
+.reenactment-carousel { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 16px; align-items: center; }
+.grid-collection { display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.grid-collection::-webkit-scrollbar { display: none; }
+.nine-grid { flex: 0 0 100%; min-width: 0; box-sizing: border-box; scroll-snap-align: start; gap: 8px; padding: 0; background: #fff; border-radius: 0; }
+.nine-grid video { width: 100%; background: #fff; border-radius: 0; }
+.reenactment-position { text-align: center !important; margin-top: 12px; font-size: 14px; }
+@media (max-width: 760px) {
+  .reenactment-carousel { grid-template-columns: 32px minmax(0, 1fr) 32px; gap: 6px; }
+  .reenactment-carousel .comparison-button { width: 32px; height: 32px; }
+  .nine-grid { gap: 3px; }
+}

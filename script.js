@@ -70,3 +70,35 @@ document.querySelectorAll("[data-comparison-viewer]").forEach((viewer) => {
 
   updateComparison();
 });
+
+// Native horizontal scrolling supports touch, trackpad, buttons, and arrow keys.
+document.querySelectorAll('[data-reenactment-carousel]').forEach((carousel) => {
+  const track = carousel.querySelector('[data-reenactment-track]');
+  const slides = Array.from(track.children);
+  const prev = carousel.querySelector('[data-reenactment-prev]');
+  const next = carousel.querySelector('[data-reenactment-next]');
+  const position = carousel.parentElement.querySelector('[data-reenactment-position]');
+  const index = () => Math.round(track.scrollLeft / Math.max(track.clientWidth, 1));
+  const update = () => {
+    const current = index();
+    prev.disabled = current === 0;
+    next.disabled = current === slides.length - 1;
+    position.textContent = `${current + 1} / ${slides.length}`;
+    slides.forEach((slide, i) => slide.querySelectorAll('video').forEach((video) => {
+      if (i !== current) video.pause();
+    }));
+  };
+  const move = (step) => {
+    const target = Math.max(0, Math.min(slides.length - 1, index() + step));
+    track.scrollTo({ left: target * track.clientWidth, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  };
+  prev.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  track.addEventListener('scroll', update, { passive: true });
+  track.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault(); move(event.key === 'ArrowLeft' ? -1 : 1);
+    }
+  });
+  update();
+});
