@@ -484,3 +484,21 @@ body { font-family: 'Noto Sans', sans-serif; font-size: 16px; font-weight: 400; 
 @media (max-width: 760px) {
   .comparison-container, .title-container { max-width: calc(100vw - 2rem); }
 }
+
+/* Readable, narrower abstract and quieter figure captions. */
+#abstract .content, .abstract-copy {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  width: 100%;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+#abstract .content p, .abstract-copy p { font: inherit; margin: 0; }
+.section-caption, .teaser .subtitle, .overview-frame + .subtitle,
+figcaption, #latest-update figcaption {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
