@@ -476,3 +476,11 @@ body { font-family: 'Noto Sans', sans-serif; font-size: 16px; font-weight: 400; 
 }
 .teaser .subtitle { font-family: 'Google Sans', 'Noto Sans', sans-serif; }
 #abstract .content, .abstract-copy { font-size: 0.8125rem; line-height: 1.45; }
+
+/* Match the reference page's content and title widths. */
+:root { --max-desktop: 960px; }
+.comparison-container { max-width: min(960px, calc(100vw - 3rem)); }
+.title-container { max-width: min(750px, calc(100vw - 3rem)); }
+@media (max-width: 760px) {
+  .comparison-container, .title-container { max-width: calc(100vw - 2rem); }
+}
