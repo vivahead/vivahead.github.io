@@ -402,3 +402,25 @@ video {
     max-width: 100%;
   }
 }
+
+/* Paper authors and affiliations. */
+.publication-authors {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.2rem;
+  margin: 1.25rem auto 0;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  text-align: center;
+  color: #3273dc;
+}
+.publication-authors span { white-space: nowrap; }
+.publication-authors sup,
+.publication-affiliations sup { font-size: 0.7em; }
+.publication-affiliations {
+  margin: 0.35rem auto 0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  text-align: center;
+}
