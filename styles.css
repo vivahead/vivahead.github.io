@@ -424,3 +424,24 @@ video {
   line-height: 1.5;
   text-align: center;
 }
+
+/* Compact abstracts and left-aligned publication layout. */
+body { text-align: left; }
+h1, h2, h3, h4, p, figcaption, footer,
+.publication-title, .hero-title-block, .publication-authors,
+.publication-affiliations, .has-text-centered, .section-caption,
+#latest-update h2, #latest-update figcaption, #latest-update .intro {
+  text-align: left !important;
+}
+.publication-authors { justify-content: flex-start; }
+.publication-title { max-width: none; }
+#abstract .content, .abstract-copy {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+#abstract .content p, .abstract-copy p { margin: 0; }
+
+:root { --max-desktop: 1080px; }
+@media (max-width: 760px) {
+  .publication-title { max-width: none; }
+}

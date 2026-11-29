@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261129-authors" />
+    <link rel="stylesheet" href="styles.css?v=20261129-layout" />
   </head>
   <body>
     <main>
@@ -80,24 +80,21 @@
                 existing full-head methods are largely non-animatable. The few methods that attempt to support both
                 full-head reconstruction and animation are still limited, often rely on mesh-based representations,
                 and may struggle to produce plausible back-head geometry or reliably preserve facial identity.
-              </p>
-              <p>
+
                 We present <strong>VivaHead</strong>, a generation-augmented Gaussian avatar framework for
                 single-image full-head reconstruction and animation. Our method compensates for the severe information
                 deficiency of a single portrait with two complementary types of synthesized observations: multi-view
                 images under predefined viewpoints, and multi-expression images of the same identity via
                 diffusion-based reenactment. Together, these synthesized observations provide informative cues for
                 both full-head completion and animation detail recovery.
-              </p>
-              <p>
+
                 The source image, together with the generated multi-view and multi-expression images, is fed into a
                 feed-forward Gaussian reconstruction branch that predicts an initial canonical animatable full-head
                 avatar in a single forward pass. We further adopt an expression-neutral representation that suppresses
                 source-expression leakage into the canonical avatar. Starting from this initial prediction, we apply a
                 lightweight refinement stage that leverages the synthesized observations to improve geometry and
                 appearance details.
-              </p>
-              <p>
+
                 Experiments show that VivaHead outperforms existing approaches in both full-head reconstruction and
                 animation, producing more plausible back-head geometry, stronger frontal identity preservation, and
                 more vivid expression-dependent details.
