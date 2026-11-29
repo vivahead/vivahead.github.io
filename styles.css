@@ -447,3 +447,11 @@ h1, h2, h3, h4, p, figcaption, footer,
 }
 
 .publication-title { text-align: center !important; }
+
+/* Center publication metadata and section headings; keep body copy left aligned. */
+body, body * { color: #000 !important; }
+.publication-authors { justify-content: center; }
+.publication-authors, .publication-affiliations,
+.title, .section-title, .section-subtitle, #latest-update h2 {
+  text-align: center !important;
+}
