@@ -544,3 +544,33 @@ figcaption, #latest-update figcaption {
 .publication-header .title-container { max-width: min(960px, calc(100vw - 3rem)); }
 @media (max-width: 1000px) { .publication-title { font-size: clamp(12px, 3.15vw, 32px); } }
 @media (max-width: 760px) { .publication-header .title-container { max-width: calc(100vw - 2rem); } }
+
+/* Match RealArt's publication metadata and heading typography. */
+.publication-title, .publication-authors, .publication-affiliations,
+.title.is-3, .title.is-4, .section-title, .section-subtitle, #latest-update h2 {
+  font-family: 'Lato', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Roboto, Helvetica, Arial, sans-serif;
+}
+h1.publication-title {
+  font-size: 35.2px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.003em;
+}
+.publication-title strong { font-weight: 700; }
+.publication-authors, .publication-affiliations {
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.47;
+  letter-spacing: 0.011em;
+}
+.title.is-3:not(h1), .section-title, #latest-update h2 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.125;
+  letter-spacing: 0.004em;
+}
+@media (max-width: 720px) {
+  .publication-authors, .publication-affiliations { font-size: 17px; }
+  .title.is-3:not(h1), .section-title, #latest-update h2 { font-size: 25.6px; }
+}
+@media (max-width: 1000px) { h1.publication-title { font-size: clamp(12px, 3.15vw, 35.2px); } }
