@@ -515,3 +515,6 @@ figcaption, #latest-update figcaption {
   .reenactment-carousel .comparison-button { width: 32px; height: 32px; }
   .nine-grid { gap: 3px; }
 }
+
+/* Display figures without decorative frames. */
+.media-frame, img { border: 0; border-radius: 0; box-shadow: none; }
