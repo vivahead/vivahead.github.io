@@ -574,3 +574,13 @@ h1.publication-title {
   .title.is-3:not(h1), .section-title, #latest-update h2 { font-size: 25.6px; }
 }
 @media (max-width: 1000px) { h1.publication-title { font-size: clamp(12px, 3.15vw, 35.2px); } }
+
+/* Main title one size above author information. */
+h1.publication-title, h1.title.publication-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+@media (max-width: 720px) {
+  h1.publication-title, h1.title.publication-title { font-size: 20px; }
+}
