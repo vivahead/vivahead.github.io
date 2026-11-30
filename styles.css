@@ -123,7 +123,7 @@ video {
 }
 
 .is-light {
-  background: var(--light);
+  background: #ffffff;
 }
 
 .media-frame {
