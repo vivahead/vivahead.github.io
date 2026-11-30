@@ -518,3 +518,18 @@ figcaption, #latest-update figcaption {
 
 /* Display figures without decorative frames. */
 .media-frame, img { border: 0; border-radius: 0; box-shadow: none; }
+
+/* Consistent spacing across page sections and figure captions. */
+:root { --section-space: 32px; --subsection-space: 40px; --heading-space: 24px; --caption-space: 12px; }
+.hero .hero-body, .hero.is-small .hero-body { padding: var(--section-space) 24px; }
+.title.is-3, .title.is-4, .section-title, .section-subtitle { margin: 0 0 var(--heading-space); }
+.publication-title { margin: 0 auto; }
+.section-caption, .teaser .subtitle, .overview-frame + .subtitle, figcaption { margin: var(--caption-space) 0 0; }
+.title + p.section-caption { margin: 0 0 var(--heading-space); }
+@media (max-width: 760px) {
+  :root { --section-space: 24px; --subsection-space: 32px; --heading-space: 20px; }
+  .hero .hero-body, .hero.is-small .hero-body { padding-left: 16px; padding-right: 16px; }
+}
+
+.gallery-block, .gallery-block + .gallery-block { margin-top: var(--subsection-space); }
+#gallery .container > .title + .gallery-block { margin-top: 0; }
