@@ -533,3 +533,9 @@ figcaption, #latest-update figcaption {
 
 .gallery-block, .gallery-block + .gallery-block { margin-top: var(--subsection-space); }
 #gallery .container > .title + .gallery-block { margin-top: 0; }
+
+/* Keep the publication title on two balanced lines. */
+.publication-title span { display: block; white-space: nowrap; }
+@media (max-width: 760px) {
+  .publication-title { font-size: clamp(14px, 3.6vw, 27px); line-height: 1.2; }
+}
