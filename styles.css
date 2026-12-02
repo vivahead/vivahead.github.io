@@ -584,3 +584,14 @@ h1.publication-title, h1.title.publication-title {
 @media (max-width: 720px) {
   h1.publication-title, h1.title.publication-title { font-size: 20px; }
 }
+
+.publication-venue {
+  margin-top: 10px;
+  font-family: 'Lato', sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.47;
+  text-align: center;
+  color: #000;
+}
+@media (max-width: 720px) { .publication-venue { font-size: 17px; } }
